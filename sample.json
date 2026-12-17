@@ -1,0 +1,56 @@
+[
+  {
+    "topic": "Restaurant",
+    "text": "From my experience, the dessert was excellent.",
+    "label": "Positive",
+    "words": 7
+  },
+  {
+    "topic": "Restaurant",
+    "text": "For me, the service was awful.",
+    "label": "Negative",
+    "words": 6
+  },
+  {
+    "topic": "Restaurant",
+    "text": "This time, the coffee was average.",
+    "label": "Neutral",
+    "words": 6
+  },
+  {
+    "topic": "Restaurant",
+    "text": "Overall, the atmosphere was great.",
+    "label": "Positive",
+    "words": 5
+  },
+  {
+    "topic": "Restaurant",
+    "text": "For me, the food was poor.",
+    "label": "Negative",
+    "words": 6
+  },
+  {
+    "topic": "Restaurant",
+    "text": "Overall, the service was ordinary.",
+    "label": "Neutral",
+    "words": 5
+  },
+  {
+    "topic": "Restaurant",
+    "text": "From my experience, the food was excellent.",
+    "label": "Positive",
+    "words": 7
+  },
+  {
+    "topic": "Restaurant",
+    "text": "This time, the dessert was poor.",
+    "label": "Negative",
+    "words": 6
+  },
+  {
+    "topic": "Restaurant",
+    "text": "Overall, the food was typical.",
+    "label": "Neutral",
+    "words": 5
+  }
+]
